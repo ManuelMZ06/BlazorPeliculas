@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\pages\\peliculas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\pages\\peliculas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\tarjetapelicula.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\tarjetapelicula.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\services\\peliculasservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:services\\peliculasservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\pages\\estadisticas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\pages\\estadisticas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\components\\pages\\peliculanueva.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:components\\pages\\peliculanueva.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|c:\\users\\manue\\documents\\contenido umg\\8vo ciclo 2025\\desarrollo web\\peliculasblazorapp\\peliculasblazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA437ABB-6391-40AA-8BC3-BCF38BB5295F}|PeliculasBlazorApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-21T01:53:18.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T21:33:16.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Peliculas.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\Peliculas.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Peliculas.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\Peliculas.razor",
+              "RelativeToolTip": "Components\\Pages\\Peliculas.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T21:29:43.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Routes.razor",
+              "RelativeToolTip": "Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T17:23:15.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Components\\App.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\App.razor",
+              "RelativeToolTip": "Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T17:23:13.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T17:23:25.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TarjetaPelicula.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\TarjetaPelicula.razor",
+              "RelativeDocumentMoniker": "Components\\TarjetaPelicula.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\TarjetaPelicula.razor",
+              "RelativeToolTip": "Components\\TarjetaPelicula.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T21:19:08.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PeliculasServices.cs",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Services\\PeliculasServices.cs",
+              "RelativeDocumentMoniker": "Services\\PeliculasServices.cs",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Services\\PeliculasServices.cs",
+              "RelativeToolTip": "Services\\PeliculasServices.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T21:04:43.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Models\\Pelicula.cs",
+              "RelativeDocumentMoniker": "Models\\Pelicula.cs",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Models\\Pelicula.cs",
+              "RelativeToolTip": "Models\\Pelicula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:34:15.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\_Imports.razor",
+              "RelativeToolTip": "Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T17:23:12.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T22:55:38.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Estadisticas.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\Estadisticas.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Estadisticas.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\Estadisticas.razor",
+              "RelativeToolTip": "Components\\Pages\\Estadisticas.razor",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T21:30:13.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PeliculaNueva.razor",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\PeliculaNueva.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\PeliculaNueva.razor",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Components\\Pages\\PeliculaNueva.razor",
+              "RelativeToolTip": "Components\\Pages\\PeliculaNueva.razor",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T21:27:07.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\manue\\Documents\\Contenido UMG\\8vo Ciclo 2025\\Desarrollo Web\\PeliculasBlazorApp\\PeliculasBlazorApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T21:17:10.53Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1634,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

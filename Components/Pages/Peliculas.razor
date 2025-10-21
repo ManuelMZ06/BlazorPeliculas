@@ -1,0 +1,117 @@
+﻿@page "/peliculas"
+@using PeliculasBlazorApp.Models
+@inject PeliculasBlazorApp.Services.PeliculasServices Servicio
+@rendermode InteractiveServer
+@implements IDisposable
+
+<h3>Catálogo de películas</h3>
+
+<div class="card p-3 mb-3">
+    <div class="row g-3">
+        <div class="col-md-4">
+            <label class="form-label">Filtrar por género (texto contiene)</label>
+            <input class="form-control" @bind="FiltroGenero" placeholder="Ej: drama, acción..." />
+        </div>
+        <div class="col-md-3">
+            <label class="form-label">Calificación mínima</label>
+            <input type="number" class="form-control" @bind="FiltroCalMinimo" step="0.1" min="0" max="10" />
+        </div>
+        <div class="col-md-3 d-flex align-items-end">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="chkFavs" @bind="SoloFavoritas" />
+                <label class="form-check-label" for="chkFavs"> Solo favoritas</label>
+            </div>
+        </div>
+        <div class="col-md-1 d-flex align-items-end">
+            <button class="btn btn-primary w-100" @onclick="ActualizarFiltros">Buscar</button>
+        </div>
+        <div class="col-md-1 d-flex align-items-end">
+            <button class="btn btn-outline-secondary w-100" @onclick="LimpiarFiltros">Limpiar</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="text-muted mb-2">
+    @if (peliculasFiltradas.Any())
+    {
+        <small>Mostrando @peliculasFiltradas.Count() de @Servicio.ObtenerTodas().Count películas</small>
+    }
+    else if (Servicio.ObtenerTodas().Count > 0)
+    {
+        <small>No se encontraron resultados para los filtros aplicados</small>
+    }
+</div>
+
+@if (!peliculasFiltradas.Any())
+{
+    @if (Servicio.ObtenerTodas().Count == 0)
+    {
+        <div class="alert alert-info">
+            <h4>No hay películas registradas</h4>
+            <p>Comienza agregando tu primera película.</p>
+            <a class="btn btn-primary" href="/pelicula-nueva">+ Agregar primera película</a>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning">
+            No hay películas que coincidan con los filtros aplicados.
+            <button class="btn btn-link" @onclick="LimpiarFiltros">Limpiar filtros</button>
+        </div>
+    }
+}
+else
+{
+    @foreach (var p in peliculasFiltradas)
+    {
+        <TarjetaPelicula Pelicula="p" OnAlternarFavorita="AlternarFavorita" />
+    }
+}
+
+<hr />
+<a class="btn btn-primary" href="/pelicula-nueva">+ Nueva película</a>
+
+@code {
+    private string? FiltroGenero;
+    private double? FiltroCalMinimo;
+    private bool SoloFavoritas;
+    private IEnumerable<Pelicula> peliculasFiltradas = Enumerable.Empty<Pelicula>();
+
+    protected override void OnInitialized()
+    {
+        Servicio.OnCambio += ActualizarLista;
+        ActualizarFiltros();
+    }
+
+    private void ActualizarLista()
+    {
+        ActualizarFiltros();
+        InvokeAsync(StateHasChanged);
+    }
+
+    private void ActualizarFiltros()
+    {
+        peliculasFiltradas = Servicio.Filtrar(FiltroGenero, FiltroCalMinimo, SoloFavoritas);
+        StateHasChanged();
+    }
+
+    private void LimpiarFiltros()
+    {
+        FiltroGenero = null;
+        FiltroCalMinimo = null;
+        SoloFavoritas = false;
+        ActualizarFiltros();
+    }
+
+    private void AlternarFavorita(Guid id)
+    {
+        Servicio.AlternarFavorita(id);
+        // No necesitas llamar ActualizarFiltros aquí porque el evento OnCambio lo hará
+    }
+
+    public void Dispose()
+    {
+        Servicio.OnCambio -= ActualizarLista;
+    }
+}

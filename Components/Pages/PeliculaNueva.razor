@@ -1,0 +1,98 @@
+﻿@page "/pelicula-nueva"
+@using PeliculasBlazorApp.Models
+@inject PeliculasBlazorApp.Services.PeliculasServices Servicio
+@inject NavigationManager Nav
+@rendermode InteractiveServer
+
+<h3>Nueva película</h3>
+<p class="text-muted">Completa los datos y presiona "Guardar".</p>
+
+@if (mostrarMensaje)
+{
+    <div class="alert alert-success alert-dismissible fade show">
+        <i class="bi bi-check-circle"></i> ¡Película guardada exitosamente!
+        <button type="button" class="btn-close" @onclick="() => mostrarMensaje = false"></button>
+    </div>
+}
+
+<EditForm Model="@_modelo" OnValidSubmit="@Guardar">
+    <DataAnnotationsValidator />
+    <ValidationSummary class="text-danger" />
+
+    <div class="mb-3">
+        <label class="form-label">Título *</label>
+        <InputText class="form-control" @bind-Value="_modelo.Titulo" />
+        <ValidationMessage For="() => _modelo.Titulo" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Género *</label>
+        <InputText class="form-control" @bind-Value="_modelo.Genero" />
+        <ValidationMessage For="() => _modelo.Genero" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Año (1900–2100)</label>
+        <InputNumber class="form-control" @bind-Value="_modelo.Anio" />
+        <ValidationMessage For="() => _modelo.Anio" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Calificación (0–10)</label>
+        <InputNumber class="form-control" @bind-Value="_modelo.Calificacion" step="0.1" />
+        <ValidationMessage For="() => _modelo.Calificacion" class="text-danger" />
+    </div>
+
+    <button type="submit" class="btn btn-primary me-2" disabled="@guardandoPelicula">
+        @if (guardandoPelicula)
+        {
+            <span class="spinner-border spinner-border-sm me-2"></span>
+            <text>Guardando...</text>
+        }
+        else
+        {
+            <text>Guardar</text>
+        }
+    </button>
+    <button type="button" class="btn btn-secondary" @onclick="Limpiar">Limpiar</button>
+</EditForm>
+
+<hr />
+<a class="btn btn-link" href="/peliculas">← Ir al catálogo</a>
+
+@code {
+    private Pelicula _modelo = new() { Anio = DateTime.Now.Year };
+    private bool mostrarMensaje = false;
+    private bool guardandoPelicula = false;
+
+    private void Limpiar()
+    {
+        _modelo = new Pelicula
+        {
+            Anio = DateTime.Now.Year,
+            Calificacion = 0
+        };
+        mostrarMensaje = false;
+    }
+
+    private async Task Guardar()
+    {
+        guardandoPelicula = true;
+        
+        try
+        {
+            Servicio.Agregar(_modelo);
+            Limpiar(); // Limpiar formulario después de guardar
+            mostrarMensaje = true;
+            
+            // Ocultar mensaje después de 4 segundos
+            await Task.Delay(4000);
+            mostrarMensaje = false;
+            StateHasChanged();
+        }
+        finally
+        {
+            guardandoPelicula = false;
+        }
+    }
+}

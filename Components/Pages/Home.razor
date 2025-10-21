@@ -1,0 +1,73 @@
+﻿@page "/"
+
+<PageTitle>Películas App - Inicio</PageTitle>
+
+<div class="text-center">
+    <h1 class="display-4 mb-4">🎬 Bienvenido a Películas App</h1>
+    <p class="lead text-muted mb-5">Administra tu colección personal de películas de manera fácil y organizada</p>
+    
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-plus-square-fill text-primary" style="font-size: 3rem;"></i>
+                    </div>
+                    <h4 class="card-title">Agregar Películas</h4>
+                    <p class="card-text text-muted">
+                        Registra nuevas películas con título, género, año y calificación. 
+                        Formulario con validación completa.
+                    </p>
+                    <a href="/pelicula-nueva" class="btn btn-primary">
+                        <i class="bi bi-plus-lg"></i> Nueva Película
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-collection-play-fill text-success" style="font-size: 3rem;"></i>
+                    </div>
+                    <h4 class="card-title">Explorar Catálogo</h4>
+                    <p class="card-text text-muted">
+                        Navega por tu colección, filtra por género y calificación, 
+                        y marca tus películas favoritas.
+                    </p>
+                    <a href="/peliculas" class="btn btn-success">
+                        <i class="bi bi-film"></i> Ver Catálogo
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="mb-3">
+                        <i class="bi bi-bar-chart-fill text-info" style="font-size: 3rem;"></i>
+                    </div>
+                    <h4 class="card-title">Ver Estadísticas</h4>
+                    <p class="card-text text-muted">
+                        Revisa el total de películas, cantidad de favoritas 
+                        y promedio de calificaciones.
+                    </p>
+                    <a href="/estadisticas" class="btn btn-info">
+                        <i class="bi bi-graph-up"></i> Estadísticas
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5 pt-4 border-top">
+        <p class="text-muted">
+            <small>
+                <strong>Características:</strong> 
+                Sin base de datos • Estado en memoria • Blazor Server • .NET 8
+            </small>
+        </p>
+    </div>
+</div>

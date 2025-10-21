@@ -1,0 +1,61 @@
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\appsettings.Development.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\appsettings.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.staticwebassets.runtime.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.staticwebassets.endpoints.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.exe
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.deps.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.runtimeconfig.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.dll
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.pdb
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.AssemblyInfoInputs.cache
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.AssemblyInfo.cs
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.csproj.CoreCompileInputs.cache
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\bundle\PeliculasBlazorApp.styles.css
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\projectbundle\PeliculasBlazorApp.bundle.scp.css
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.build.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.development.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.dll
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\refint\PeliculasBlazorApp.dll
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.pdb
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.genruntimeconfig.cache
+D:\Documentos\UNIVERSIDAD\2025\CURSOS\segundo semestre\desarrollo web\repasos\PeliculasBlazorApp\obj\Debug\net8.0\ref\PeliculasBlazorApp.dll
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\appsettings.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.staticwebassets.runtime.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.exe
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.deps.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.runtimeconfig.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.dll
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\bin\Debug\net8.0\PeliculasBlazorApp.pdb
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.AssemblyInfoInputs.cache
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.AssemblyInfo.cs
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.csproj.CoreCompileInputs.cache
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets\msbuild.PeliculasBlazorApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets\msbuild.build.PeliculasBlazorApp.props
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.PeliculasBlazorApp.props
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.PeliculasBlazorApp.props
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\bundle\PeliculasBlazorApp.styles.css
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\scopedcss\projectbundle\PeliculasBlazorApp.bundle.scp.css
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.dll
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\refint\PeliculasBlazorApp.dll
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.pdb
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\PeliculasBlazorApp.genruntimeconfig.cache
+C:\Users\manue\Documents\Contenido UMG\8vo Ciclo 2025\Desarrollo Web\PeliculasBlazorApp\PeliculasBlazorApp\obj\Debug\net8.0\ref\PeliculasBlazorApp.dll

@@ -1,0 +1,35 @@
+﻿<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">Películas</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" aria-label="Abrir menú" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <nav class="flex-column">
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/" Match="NavLinkMatch.All">
+                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Inicio
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/peliculas">
+                <span class="bi bi-collection-play-fill-nav-menu" aria-hidden="true"></span> Catálogo
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/pelicula-nueva">
+                <span class="bi bi-plus-square-fill-nav-menu" aria-hidden="true"></span> Película nueva
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/estadisticas">
+                <span class="bi bi-bar-chart-fill-nav-menu" aria-hidden="true"></span> Estadísticas
+            </NavLink>
+        </div>
+    </nav>
+</div>

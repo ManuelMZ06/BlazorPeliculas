@@ -1,0 +1,98 @@
+﻿@page "/estadisticas"
+@inject PeliculasBlazorApp.Services.PeliculasServices Servicio
+@rendermode InteractiveServer
+@implements IDisposable
+
+<h3>Estadísticas</h3>
+
+@if (_total > 0)
+{
+    <div class="row g-3 my-2">
+        <div class="col-md-4">
+            <div class="border rounded p-3 text-center bg-light">
+                <div class="h4 mb-1 text-primary">Total</div>
+                <div class="display-6 fw-bold">@_total</div>
+                <small class="text-muted">películas registradas</small>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="border rounded p-3 text-center bg-light">
+                <div class="h4 mb-1 text-danger">Favoritas</div>
+                <div class="display-6 fw-bold">@_favoritas</div>
+                <small class="text-muted">@(CalcularPorcentaje())% del total</small>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="border rounded p-3 text-center bg-light">
+                <div class="h4 mb-1 text-success">Promedio</div>
+                <div class="display-6 fw-bold">@_promedio</div>
+                <small class="text-muted">calificación sobre 10</small>
+            </div>
+        </div>
+    </div>
+    
+    <div class="mt-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Resumen</h5>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Películas totales:</span>
+                        <strong>@_total</strong>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Películas favoritas:</span>
+                        <strong>@_favoritas (@CalcularPorcentaje()%)</strong>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Calificación promedio:</span>
+                        <strong>@_promedio / 10</strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-info text-center">
+        <h4>No hay datos para mostrar</h4>
+        <p>Agrega algunas películas para ver las estadísticas.</p>
+        <a class="btn btn-primary" href="/pelicula-nueva">+ Agregar primera película</a>
+    </div>
+}
+
+<hr />
+<a class="btn btn-link" href="/peliculas">← Volver al catálogo</a>
+
+@code {
+    private int _total;
+    private int _favoritas;
+    private double _promedio;
+
+    protected override void OnInitialized()
+    {
+        Servicio.OnCambio += ActualizarEstadisticas;
+        ActualizarEstadisticas();
+    }
+
+    private void ActualizarEstadisticas()
+    {
+        var (total, favoritas, promedio) = Servicio.ObtenerEstadisticas();
+        _total = total;
+        _favoritas = favoritas;
+        _promedio = promedio;
+        InvokeAsync(StateHasChanged);
+    }
+
+    private string CalcularPorcentaje()
+    {
+        if (_total == 0) return "0";
+        return Math.Round(((double)_favoritas / _total) * 100, 1).ToString("F1");
+    }
+
+    public void Dispose()
+    {
+        Servicio.OnCambio -= ActualizarEstadisticas;
+    }
+}
